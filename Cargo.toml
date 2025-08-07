@@ -1,0 +1,10 @@
+[package]
+name = "blame"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+bevy = { version = "0.14", features = ["default"] }
+bevy_rapier3d = "0.27"
+bevy_inspector_egui = "0.25"
+rand = "0.8"
